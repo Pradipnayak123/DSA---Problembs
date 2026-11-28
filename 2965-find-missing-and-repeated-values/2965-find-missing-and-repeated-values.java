@@ -1,28 +1,24 @@
 class Solution {
     public int[] findMissingAndRepeatedValues(int[][] grid) {
-        int rows = grid.length;
-        int cols = grid[0].length;
-        int n = rows * cols;
-
-        int[] count = new int[n + 1];
-
-        for (int i = 0; i < rows; i++) {
-            for (int j = 0; j < cols; j++) {
-                count[grid[i][j]]++;
+        int row = grid.length;
+        long n = (long)row*row;
+        long sn = (n*(n+1))/2;
+        long sn2 = (n*(n+1)*(2*n+1))/6;
+        long s= 0;
+        long s2 = 0;
+        for(int i=0;i<row;i++){
+            for(int j=0;j<grid[i].length;j++){
+                s+=grid[i][j];
+                s2+=(long)grid[i][j] * (long)grid[i][j];
             }
         }
+        long val1 = s-sn;
+        long val2 = s2-sn2;
+        val2 = val2/val1;
+        long x = (val1+val2)/2;
+        long y = val2 - x;
 
-        int repeating = -1;
-        int missing = -1;
+        return new int[]{(int)x,(int)y};
 
-        for (int num = 1; num <= n; num++) {
-            if (count[num] == 2) {
-                repeating = num;
-            } else if (count[num] == 0) {
-                missing = num;
-            }
-        }
-
-        return new int[]{repeating, missing};
     }
 }
