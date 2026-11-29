@@ -14,6 +14,7 @@
 | [0231-power-of-two](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0268-missing-number) |
 | [0775-global-and-local-inversions](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0775-global-and-local-inversions) |
+| [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
 | [1688-count-of-matches-in-tournament](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1688-count-of-matches-in-tournament) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2769-find-the-maximum-achievable-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2965-find-missing-and-repeated-values) |
@@ -46,6 +47,7 @@
 | [0485-max-consecutive-ones](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0493-reverse-pairs) |
 | [0775-global-and-local-inversions](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0775-global-and-local-inversions) |
+| [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2643-row-with-maximum-ones](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2643-row-with-maximum-ones) |
@@ -148,6 +150,7 @@
 | [0118-pascals-triangle](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0152-maximum-product-subarray) |
+| [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
 ## Quicksort
 |  |
 | ------- |
@@ -192,4 +195,16 @@
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0493-reverse-pairs) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
