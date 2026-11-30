@@ -48,6 +48,7 @@
 | [0493-reverse-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0493-reverse-pairs) |
 | [0775-global-and-local-inversions](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0775-global-and-local-inversions) |
 | [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
+| [1539-kth-missing-positive-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2643-row-with-maximum-ones](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2643-row-with-maximum-ones) |
@@ -93,6 +94,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0268-missing-number) |
 | [0493-reverse-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0493-reverse-pairs) |
+| [1539-kth-missing-positive-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1539-kth-missing-positive-number) |
 ## Sorting
 |  |
 | ------- |
