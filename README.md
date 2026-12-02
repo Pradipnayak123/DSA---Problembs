@@ -13,6 +13,7 @@
 | [0202-happy-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0279-perfect-squares) |
 | [0775-global-and-local-inversions](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0775-global-and-local-inversions) |
 | [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
 | [1688-count-of-matches-in-tournament](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1688-count-of-matches-in-tournament) |
@@ -152,6 +153,7 @@
 | [0118-pascals-triangle](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0152-maximum-product-subarray) |
+| [0279-perfect-squares](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0279-perfect-squares) |
 | [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
 ## Quicksort
 |  |
@@ -209,4 +211,16 @@
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0279-perfect-squares) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
