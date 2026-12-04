@@ -50,6 +50,7 @@
 | [0493-reverse-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0493-reverse-pairs) |
 | [0775-global-and-local-inversions](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0775-global-and-local-inversions) |
 | [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
+| [0896-monotonic-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0896-monotonic-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1539-kth-missing-positive-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1752-check-if-array-is-sorted-and-rotated) |
