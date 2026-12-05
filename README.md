@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0048-rotate-image) |
@@ -80,6 +81,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0231-power-of-two) |
 ## Hash Table
@@ -226,4 +228,8 @@
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0279-perfect-squares) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
