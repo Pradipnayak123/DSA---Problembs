@@ -49,6 +49,7 @@
 | [0283-move-zeroes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0493-reverse-pairs) |
+| [0724-find-pivot-index](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0724-find-pivot-index) |
 | [0775-global-and-local-inversions](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0775-global-and-local-inversions) |
 | [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
 | [0896-monotonic-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0896-monotonic-array) |
@@ -232,4 +233,8 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0002-add-two-numbers) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
