@@ -19,6 +19,7 @@
 | [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1688-count-of-matches-in-tournament](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1688-count-of-matches-in-tournament) |
+| [2396-strictly-palindromic-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2396-strictly-palindromic-number) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2769-find-the-maximum-achievable-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2965-find-missing-and-repeated-values) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -74,6 +75,7 @@
 | [0283-move-zeroes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0283-move-zeroes) |
 | [0680-valid-palindrome-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0680-valid-palindrome-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2396-strictly-palindromic-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2396-strictly-palindromic-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -238,4 +240,8 @@
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0724-find-pivot-index) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
