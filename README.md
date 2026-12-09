@@ -18,6 +18,7 @@
 | [0775-global-and-local-inversions](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0775-global-and-local-inversions) |
 | [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1512-number-of-good-pairs) |
 | [1688-count-of-matches-in-tournament](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1688-count-of-matches-in-tournament) |
 | [2396-strictly-palindromic-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2396-strictly-palindromic-number) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2769-find-the-maximum-achievable-number) |
@@ -56,6 +57,7 @@
 | [0896-monotonic-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0896-monotonic-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1512-number-of-good-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1512-number-of-good-pairs) |
 | [1539-kth-missing-positive-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -97,6 +99,7 @@
 | [0202-happy-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0268-missing-number) |
+| [1512-number-of-good-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1512-number-of-good-pairs) |
 | [2965-find-missing-and-repeated-values](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2965-find-missing-and-repeated-values) |
 ## Binary Search
 |  |
@@ -136,6 +139,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0229-majority-element-ii) |
+| [1512-number-of-good-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1512-number-of-good-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
