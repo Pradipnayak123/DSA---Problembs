@@ -58,6 +58,7 @@
 | [0896-monotonic-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0896-monotonic-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1470-shuffle-the-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1512-number-of-good-pairs) |
 | [1539-kth-missing-positive-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1752-check-if-array-is-sorted-and-rotated) |
