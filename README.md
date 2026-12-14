@@ -79,6 +79,7 @@
 | [0189-rotate-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0283-move-zeroes) |
+| [0392-is-subsequence](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0680-valid-palindrome-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2396-strictly-palindromic-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2396-strictly-palindromic-number) |
@@ -127,6 +128,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0020-valid-parentheses) |
+| [0392-is-subsequence](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0392-is-subsequence) |
 | [0520-detect-capital](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0520-detect-capital) |
 | [0680-valid-palindrome-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0680-valid-palindrome-ii) |
 ## Greedy
@@ -172,6 +174,7 @@
 | [0119-pascals-triangle-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0152-maximum-product-subarray) |
 | [0279-perfect-squares](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0279-perfect-squares) |
+| [0392-is-subsequence](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0392-is-subsequence) |
 | [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
 ## Quicksort
 |  |
