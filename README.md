@@ -12,6 +12,7 @@
 | [0066-plus-one](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0279-perfect-squares) |
@@ -47,6 +48,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0204-count-primes) |
 | [0219-contains-duplicate-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0268-missing-number) |
@@ -199,6 +201,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0204-count-primes) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Binary Indexed Tree
 |  |
@@ -260,4 +263,20 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0219-contains-duplicate-ii) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
