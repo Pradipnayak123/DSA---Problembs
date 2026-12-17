@@ -68,6 +68,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2643-row-with-maximum-ones](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2643-row-with-maximum-ones) |
 | [2965-find-missing-and-repeated-values](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2965-find-missing-and-repeated-values) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/3875-construct-uniform-parity-array-i) |
 ## Two Pointers
 |  |
@@ -267,6 +268,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0204-count-primes) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Primality Test
 |  |
 | ------- |
