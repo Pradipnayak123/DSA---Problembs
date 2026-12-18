@@ -108,6 +108,7 @@
 | [0219-contains-duplicate-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1512-number-of-good-pairs) |
 | [2965-find-missing-and-repeated-values](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2965-find-missing-and-repeated-values) |
 ## Binary Search
@@ -131,6 +132,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0020-valid-parentheses) |
+| [0387-first-unique-character-in-a-string](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0392-is-subsequence) |
 | [0520-detect-capital](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0520-detect-capital) |
 | [0680-valid-palindrome-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0680-valid-palindrome-ii) |
@@ -149,6 +151,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0229-majority-element-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1512-number-of-good-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -281,4 +284,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0204-count-primes) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
