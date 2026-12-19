@@ -65,6 +65,7 @@
 | [1512-number-of-good-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1512-number-of-good-pairs) |
 | [1539-kth-missing-positive-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2643-row-with-maximum-ones](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2643-row-with-maximum-ones) |
 | [2965-find-missing-and-repeated-values](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2965-find-missing-and-repeated-values) |
@@ -84,6 +85,7 @@
 | [0283-move-zeroes](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0680-valid-palindrome-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2396-strictly-palindromic-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2396-strictly-palindromic-number) |
 ## Bit Manipulation
@@ -136,6 +138,7 @@
 | [0392-is-subsequence](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0392-is-subsequence) |
 | [0520-detect-capital](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0520-detect-capital) |
 | [0680-valid-palindrome-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0680-valid-palindrome-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
 |  |
 | ------- |
