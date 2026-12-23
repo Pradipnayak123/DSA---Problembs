@@ -16,6 +16,7 @@
 | [0231-power-of-two](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0279-perfect-squares) |
+| [0326-power-of-three](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0326-power-of-three) |
 | [0775-global-and-local-inversions](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0775-global-and-local-inversions) |
 | [0877-stone-game](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -103,6 +104,7 @@
 | [0002-add-two-numbers](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0326-power-of-three) |
 ## Hash Table
 |  |
 | ------- |
