@@ -73,6 +73,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2643-row-with-maximum-ones](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2643-row-with-maximum-ones) |
 | [2965-find-missing-and-repeated-values](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2965-find-missing-and-repeated-values) |
+| [3842-toggle-light-bulbs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/3875-construct-uniform-parity-array-i) |
 ## Two Pointers
@@ -121,6 +122,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1512-number-of-good-pairs) |
 | [2965-find-missing-and-repeated-values](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2965-find-missing-and-repeated-values) |
+| [3842-toggle-light-bulbs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -139,6 +141,7 @@
 | [0229-majority-element-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0977-squares-of-a-sorted-array) |
+| [3842-toggle-light-bulbs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -176,6 +179,7 @@
 | [0054-spiral-matrix](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0054-spiral-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/1688-count-of-matches-in-tournament) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3842-toggle-light-bulbs](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
