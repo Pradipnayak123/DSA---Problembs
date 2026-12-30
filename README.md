@@ -45,6 +45,7 @@
 | [0088-merge-sorted-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0119-pascals-triangle-ii) |
+| [0134-gas-station](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -157,6 +158,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0134-gas-station](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0134-gas-station) |
 | [0680-valid-palindrome-ii](https://github.com/Pradipnayak123/DSA---Problembs/tree/master/0680-valid-palindrome-ii) |
 ## Divide and Conquer
 |  |
